@@ -1,0 +1,716 @@
+[
+ {
+  "id": "pinguino_1",
+  "file": "pinguino_1.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 1, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 1,
+  "poi": "pinguino_1_fr"
+ },
+ {
+  "id": "pinguino_1_fr",
+  "file": "pinguino_1_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 1, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_2",
+  "file": "pinguino_2.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 2, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 2,
+  "poi": "pinguino_2_fr"
+ },
+ {
+  "id": "pinguino_2_fr",
+  "file": "pinguino_2_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 2, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_3",
+  "file": "pinguino_3.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 3, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 3,
+  "poi": "pinguino_3_fr"
+ },
+ {
+  "id": "pinguino_3_fr",
+  "file": "pinguino_3_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 3, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_4",
+  "file": "pinguino_4.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 4, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 4,
+  "poi": "pinguino_4_fr"
+ },
+ {
+  "id": "pinguino_4_fr",
+  "file": "pinguino_4_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 4, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_5",
+  "file": "pinguino_5.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 5, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 5,
+  "poi": "pinguino_5_fr"
+ },
+ {
+  "id": "pinguino_5_fr",
+  "file": "pinguino_5_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 5, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_6",
+  "file": "pinguino_6.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 6, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 6,
+  "poi": "pinguino_6_fr"
+ },
+ {
+  "id": "pinguino_6_fr",
+  "file": "pinguino_6_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 6, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_7",
+  "file": "pinguino_7.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 7, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 7,
+  "poi": "pinguino_7_fr"
+ },
+ {
+  "id": "pinguino_7_fr",
+  "file": "pinguino_7_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 7, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_8",
+  "file": "pinguino_8.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 8, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 8,
+  "poi": "pinguino_8_fr"
+ },
+ {
+  "id": "pinguino_8_fr",
+  "file": "pinguino_8_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 8, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_9",
+  "file": "pinguino_9.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 9, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 9,
+  "poi": "pinguino_9_fr"
+ },
+ {
+  "id": "pinguino_9_fr",
+  "file": "pinguino_9_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 9, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_10",
+  "file": "pinguino_10.mp3",
+  "categoria": "pinguini",
+  "testo": "Attenzione attenzione! Pinguino numero 10, tempo terminato! Riportate il pinguino alla cassa, grazie!",
+  "numero": 10,
+  "poi": "pinguino_10_fr"
+ },
+ {
+  "id": "pinguino_10_fr",
+  "file": "pinguino_10_fr.mp3",
+  "categoria": "francese",
+  "testo": "Attention attention ! Pingouin numéro 10, le temps est écoulé ! Ramenez le pingouin à la caisse, merci !",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_sollecito_1",
+  "file": "pinguino_sollecito_1.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 1... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 1,
+  "poi": "pinguino_sollecito_1_fr"
+ },
+ {
+  "id": "pinguino_sollecito_1_fr",
+  "file": "pinguino_sollecito_1_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 1... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_sollecito_2",
+  "file": "pinguino_sollecito_2.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 2... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 2,
+  "poi": "pinguino_sollecito_2_fr"
+ },
+ {
+  "id": "pinguino_sollecito_2_fr",
+  "file": "pinguino_sollecito_2_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 2... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_sollecito_3",
+  "file": "pinguino_sollecito_3.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 3... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 3,
+  "poi": "pinguino_sollecito_3_fr"
+ },
+ {
+  "id": "pinguino_sollecito_3_fr",
+  "file": "pinguino_sollecito_3_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 3... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_sollecito_4",
+  "file": "pinguino_sollecito_4.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 4... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 4,
+  "poi": "pinguino_sollecito_4_fr"
+ },
+ {
+  "id": "pinguino_sollecito_4_fr",
+  "file": "pinguino_sollecito_4_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 4... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_sollecito_5",
+  "file": "pinguino_sollecito_5.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 5... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 5,
+  "poi": "pinguino_sollecito_5_fr"
+ },
+ {
+  "id": "pinguino_sollecito_5_fr",
+  "file": "pinguino_sollecito_5_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 5... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_sollecito_6",
+  "file": "pinguino_sollecito_6.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 6... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 6,
+  "poi": "pinguino_sollecito_6_fr"
+ },
+ {
+  "id": "pinguino_sollecito_6_fr",
+  "file": "pinguino_sollecito_6_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 6... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_sollecito_7",
+  "file": "pinguino_sollecito_7.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 7... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 7,
+  "poi": "pinguino_sollecito_7_fr"
+ },
+ {
+  "id": "pinguino_sollecito_7_fr",
+  "file": "pinguino_sollecito_7_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 7... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_sollecito_8",
+  "file": "pinguino_sollecito_8.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 8... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 8,
+  "poi": "pinguino_sollecito_8_fr"
+ },
+ {
+  "id": "pinguino_sollecito_8_fr",
+  "file": "pinguino_sollecito_8_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 8... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_sollecito_9",
+  "file": "pinguino_sollecito_9.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 9... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 9,
+  "poi": "pinguino_sollecito_9_fr"
+ },
+ {
+  "id": "pinguino_sollecito_9_fr",
+  "file": "pinguino_sollecito_9_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 9... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_sollecito_10",
+  "file": "pinguino_sollecito_10.mp3",
+  "categoria": "pinguini_sollecito",
+  "testo": "Pinguino numero 10... ti stiamo ancora aspettando! Torna alla cassa, che i tuoi amici pinguini sentono la tua mancanza!",
+  "numero": 10,
+  "poi": "pinguino_sollecito_10_fr"
+ },
+ {
+  "id": "pinguino_sollecito_10_fr",
+  "file": "pinguino_sollecito_10_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 10... on t'attend toujours ! Reviens à la caisse, tes amis pingouins s'ennuient de toi !",
+  "numero": 10
+ },
+ {
+  "id": "pinguino_ultima_1",
+  "file": "pinguino_ultima_1.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 1, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 1,
+  "poi": "pinguino_ultima_1_fr"
+ },
+ {
+  "id": "pinguino_ultima_1_fr",
+  "file": "pinguino_ultima_1_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 1, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 1
+ },
+ {
+  "id": "pinguino_ultima_2",
+  "file": "pinguino_ultima_2.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 2, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 2,
+  "poi": "pinguino_ultima_2_fr"
+ },
+ {
+  "id": "pinguino_ultima_2_fr",
+  "file": "pinguino_ultima_2_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 2, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 2
+ },
+ {
+  "id": "pinguino_ultima_3",
+  "file": "pinguino_ultima_3.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 3, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 3,
+  "poi": "pinguino_ultima_3_fr"
+ },
+ {
+  "id": "pinguino_ultima_3_fr",
+  "file": "pinguino_ultima_3_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 3, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 3
+ },
+ {
+  "id": "pinguino_ultima_4",
+  "file": "pinguino_ultima_4.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 4, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 4,
+  "poi": "pinguino_ultima_4_fr"
+ },
+ {
+  "id": "pinguino_ultima_4_fr",
+  "file": "pinguino_ultima_4_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 4, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 4
+ },
+ {
+  "id": "pinguino_ultima_5",
+  "file": "pinguino_ultima_5.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 5, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 5,
+  "poi": "pinguino_ultima_5_fr"
+ },
+ {
+  "id": "pinguino_ultima_5_fr",
+  "file": "pinguino_ultima_5_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 5, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 5
+ },
+ {
+  "id": "pinguino_ultima_6",
+  "file": "pinguino_ultima_6.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 6, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 6,
+  "poi": "pinguino_ultima_6_fr"
+ },
+ {
+  "id": "pinguino_ultima_6_fr",
+  "file": "pinguino_ultima_6_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 6, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 6
+ },
+ {
+  "id": "pinguino_ultima_7",
+  "file": "pinguino_ultima_7.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 7, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 7,
+  "poi": "pinguino_ultima_7_fr"
+ },
+ {
+  "id": "pinguino_ultima_7_fr",
+  "file": "pinguino_ultima_7_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 7, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 7
+ },
+ {
+  "id": "pinguino_ultima_8",
+  "file": "pinguino_ultima_8.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 8, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 8,
+  "poi": "pinguino_ultima_8_fr"
+ },
+ {
+  "id": "pinguino_ultima_8_fr",
+  "file": "pinguino_ultima_8_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 8, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 8
+ },
+ {
+  "id": "pinguino_ultima_9",
+  "file": "pinguino_ultima_9.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 9, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 9,
+  "poi": "pinguino_ultima_9_fr"
+ },
+ {
+  "id": "pinguino_ultima_9_fr",
+  "file": "pinguino_ultima_9_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 9, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 9
+ },
+ {
+  "id": "pinguino_ultima_10",
+  "file": "pinguino_ultima_10.mp3",
+  "categoria": "pinguini_ultima",
+  "testo": "Pinguino numero 10, ultima chiamata! Riportatelo subito alla cassa, grazie!",
+  "numero": 10,
+  "poi": "pinguino_ultima_10_fr"
+ },
+ {
+  "id": "pinguino_ultima_10_fr",
+  "file": "pinguino_ultima_10_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pingouin numéro 10, dernier appel ! Ramenez-le immédiatement à la caisse, merci !",
+  "numero": 10
+ },
+ {
+  "id": "benvenuto",
+  "file": "benvenuto.mp3",
+  "categoria": "annunci",
+  "testo": "Benvenuti alla pista di pattinaggio di Pré-Saint-Didier! Pattini ai piedi, aria di montagna e... buon divertimento a tutti!",
+  "poi": "benvenuto_fr"
+ },
+ {
+  "id": "benvenuto_fr",
+  "file": "benvenuto_fr.mp3",
+  "categoria": "francese",
+  "testo": "Bienvenue sur la patinoire de Pré-Saint-Didier ! Patins aux pieds, air de montagne et... amusez-vous bien tous !"
+ },
+ {
+  "id": "apertura",
+  "file": "apertura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è aperta! Si parte: tutti sul ghiaccio!",
+  "poi": "apertura_fr"
+ },
+ {
+  "id": "apertura_fr",
+  "file": "apertura_fr.mp3",
+  "categoria": "francese",
+  "testo": "La patinoire est ouverte ! C'est parti : tout le monde sur la glace !"
+ },
+ {
+  "id": "chiusura_15min",
+  "file": "chiusura_15min.mp3",
+  "categoria": "orari",
+  "testo": "Mancano quindici minuti alla chiusura: godetevi gli ultimi giri!",
+  "poi": "chiusura_15min_fr"
+ },
+ {
+  "id": "chiusura_15min_fr",
+  "file": "chiusura_15min_fr.mp3",
+  "categoria": "francese",
+  "testo": "Il reste quinze minutes avant la fermeture : profitez des derniers tours !"
+ },
+ {
+  "id": "chiusura_5min",
+  "file": "chiusura_5min.mp3",
+  "categoria": "orari",
+  "testo": "Ultimi cinque minuti sul ghiaccio! Preparatevi a uscire dalla pista.",
+  "poi": "chiusura_5min_fr"
+ },
+ {
+  "id": "chiusura_5min_fr",
+  "file": "chiusura_5min_fr.mp3",
+  "categoria": "francese",
+  "testo": "Plus que cinq minutes sur la glace ! Préparez-vous à quitter la patinoire."
+ },
+ {
+  "id": "chiusura",
+  "file": "chiusura.mp3",
+  "categoria": "orari",
+  "testo": "La pista è chiusa! Grazie a tutti, vi aspettiamo presto!",
+  "poi": "chiusura_fr"
+ },
+ {
+  "id": "chiusura_fr",
+  "file": "chiusura_fr.mp3",
+  "categoria": "francese",
+  "testo": "La patinoire est fermée ! Merci à tous, et à très bientôt !"
+ },
+ {
+  "id": "regole",
+  "file": "regole.mp3",
+  "categoria": "annunci",
+  "testo": "Per divertirci tutti in sicurezza: si pattina tutti nello stesso senso, non si corre, non si spinge e niente sgambetti. Non ci si siede sulle sponde e i più piccoli devono essere accompagnati. Grazie!",
+  "poi": "regole_fr"
+ },
+ {
+  "id": "regole_fr",
+  "file": "regole_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pour s'amuser en toute sécurité : on patine tous dans le même sens, on ne court pas, on ne pousse pas et pas de croche-pieds. On ne s'assoit pas sur les bords, et les plus petits doivent être accompagnés. Merci !"
+ },
+ {
+  "id": "pausa_ghiaccio",
+  "file": "pausa_ghiaccio.mp3",
+  "categoria": "annunci",
+  "testo": "La pista chiude per qualche minuto per sistemare il ghiaccio. Torniamo subito!",
+  "poi": "pausa_ghiaccio_fr"
+ },
+ {
+  "id": "pausa_ghiaccio_fr",
+  "file": "pausa_ghiaccio_fr.mp3",
+  "categoria": "francese",
+  "testo": "La patinoire ferme quelques minutes pour refaire la glace. On revient tout de suite !"
+ },
+ {
+  "id": "riapertura",
+  "file": "riapertura.mp3",
+  "categoria": "annunci",
+  "testo": "Il ghiaccio è pronto, liscio come uno specchio! La pista è di nuovo aperta!",
+  "poi": "riapertura_fr"
+ },
+ {
+  "id": "riapertura_fr",
+  "file": "riapertura_fr.mp3",
+  "categoria": "francese",
+  "testo": "La glace est prête, lisse comme un miroir ! La patinoire est de nouveau ouverte !"
+ },
+ {
+  "id": "noleggio_pinguini",
+  "file": "noleggio_pinguini.mp3",
+  "categoria": "annunci",
+  "testo": "Per i più piccoli e per chi è alle prime armi, alla cassa vi aspettano i nostri pinguini: cinque euro per un'ora! Si pattina tenendosi a loro, e cadere diventa... quasi impossibile!",
+  "poi": "noleggio_pinguini_fr"
+ },
+ {
+  "id": "noleggio_pinguini_fr",
+  "file": "noleggio_pinguini_fr.mp3",
+  "categoria": "francese",
+  "testo": "Pour les tout-petits et les débutants, nos pingouins vous attendent à la caisse : cinq euros pour une heure ! On patine en se tenant à eux, et tomber devient... presque impossible !"
+ },
+ {
+  "id": "auguri_natale",
+  "file": "auguri_natale.mp3",
+  "categoria": "feste",
+  "testo": "Tanti auguri di buon Natale dalla pista di pattinaggio di Pré-Saint-Didier!",
+  "poi": "auguri_natale_fr"
+ },
+ {
+  "id": "auguri_natale_fr",
+  "file": "auguri_natale_fr.mp3",
+  "categoria": "francese",
+  "testo": "Toute l'équipe de la patinoire de Pré-Saint-Didier vous souhaite un joyeux Noël !"
+ },
+ {
+  "id": "auguri_capodanno",
+  "file": "auguri_capodanno.mp3",
+  "categoria": "feste",
+  "testo": "Buon anno a tutti! Il nuovo anno si comincia pattinando!",
+  "poi": "auguri_capodanno_fr"
+ },
+ {
+  "id": "auguri_capodanno_fr",
+  "file": "auguri_capodanno_fr.mp3",
+  "categoria": "francese",
+  "testo": "Bonne année à tous ! On commence la nouvelle année en patinant !"
+ },
+ {
+  "id": "ultimo_giorno",
+  "file": "ultimo_giorno.mp3",
+  "categoria": "feste",
+  "testo": "Oggi è l'ultimo giorno della pista: grazie di cuore a tutti e arrivederci alla prossima stagione!",
+  "poi": "ultimo_giorno_fr"
+ },
+ {
+  "id": "ultimo_giorno_fr",
+  "file": "ultimo_giorno_fr.mp3",
+  "categoria": "francese",
+  "testo": "Aujourd'hui, c'est le dernier jour de la patinoire : un grand merci à tous et à bientôt pour la prochaine saison !"
+ },
+ {
+  "id": "passanti_1",
+  "file": "passanti_1.mp3",
+  "categoria": "passanti",
+  "testo": "La pista di pattinaggio di Pré-Saint-Didier vi aspetta! Pattini gratis, tempo illimitato e tanta musica sotto il cielo di montagna!",
+  "poi": "passanti_1_fr"
+ },
+ {
+  "id": "passanti_1_fr",
+  "file": "passanti_1_fr.mp3",
+  "categoria": "francese",
+  "testo": "La patinoire de Pré-Saint-Didier vous attend ! Patins gratuits, temps illimité et plein de musique sous le ciel de montagne !"
+ },
+ {
+  "id": "passanti_2",
+  "file": "passanti_2.mp3",
+  "categoria": "passanti",
+  "testo": "Quest'inverno regalatevi una giornata sul ghiaccio! Alla nostra pista il divertimento è per tutta la famiglia, dai più piccoli ai nonni!",
+  "poi": "passanti_2_fr"
+ },
+ {
+  "id": "passanti_2_fr",
+  "file": "passanti_2_fr.mp3",
+  "categoria": "francese",
+  "testo": "Cet hiver, offrez-vous une journée sur la glace ! Sur notre patinoire, le plaisir est pour toute la famille, des tout-petits aux grands-parents !"
+ },
+ {
+  "id": "passanti_3",
+  "file": "passanti_3.mp3",
+  "categoria": "passanti",
+  "testo": "Pattini ai piedi e via! Sulla pista si scivola, si ride e ci si diverte insieme. E il noleggio dei pattini è gratuito!",
+  "poi": "passanti_3_fr"
+ },
+ {
+  "id": "passanti_3_fr",
+  "file": "passanti_3_fr.mp3",
+  "categoria": "francese",
+  "testo": "Patins aux pieds, c'est parti ! Sur la patinoire on glisse, on rit et on s'amuse ensemble. Et la location des patins est gratuite !"
+ },
+ {
+  "id": "passanti_4",
+  "file": "passanti_4.mp3",
+  "categoria": "passanti",
+  "testo": "Avete mai visto un pinguino pattinare? Da noi sì! Con i nostri pinguini anche i più piccoli imparano a pattinare in un attimo!",
+  "poi": "passanti_4_fr"
+ },
+ {
+  "id": "passanti_4_fr",
+  "file": "passanti_4_fr.mp3",
+  "categoria": "francese",
+  "testo": "Vous avez déjà vu un pingouin patiner ? Chez nous, oui ! Avec nos pingouins, même les plus petits apprennent à patiner en un clin d'œil !"
+ },
+ {
+  "id": "passanti_5",
+  "file": "passanti_5.mp3",
+  "categoria": "passanti",
+  "testo": "Dopo una giornata sulla neve, perché non qualche giro sul ghiaccio? La pista di Pré-Saint-Didier vi aspetta, all'aria aperta!",
+  "poi": "passanti_5_fr"
+ },
+ {
+  "id": "passanti_5_fr",
+  "file": "passanti_5_fr.mp3",
+  "categoria": "francese",
+  "testo": "Après une journée sur la neige, pourquoi pas quelques tours sur la glace ? La patinoire de Pré-Saint-Didier vous attend, en plein air !"
+ },
+ {
+  "id": "prezzi",
+  "file": "prezzi.mp3",
+  "categoria": "servizi",
+  "testo": "Alla pista l'ingresso costa dieci euro per gli adulti e otto euro per i bambini fino a dodici anni, senza limiti di tempo, e il noleggio dei pattini è gratuito!",
+  "poi": "prezzi_fr"
+ },
+ {
+  "id": "prezzi_fr",
+  "file": "prezzi_fr.mp3",
+  "categoria": "francese",
+  "testo": "L'entrée à la patinoire coûte dix euros pour les adultes et huit euros pour les enfants jusqu'à douze ans, sans limite de temps, et la location des patins est gratuite !"
+ },
+ {
+  "id": "jingle_richiamo",
+  "file": "jingle_richiamo.mp3",
+  "categoria": "jingle",
+  "testo": "Campanellini e carillon (richiamo pinguini)"
+ },
+ {
+  "id": "jingle_annuncio",
+  "file": "jingle_annuncio.mp3",
+  "categoria": "jingle",
+  "testo": "Motivetto da organetto (prima degli annunci)"
+ },
+ {
+  "id": "jingle_chiusura",
+  "file": "jingle_chiusura.mp3",
+  "categoria": "jingle",
+  "testo": "Carillon discendente (chiusura)"
+ },
+ {
+  "id": "ta_da",
+  "file": "ta_da.mp3",
+  "categoria": "jingle",
+  "testo": "Fanfara festosa (apertura e auguri)"
+ },
+ {
+  "id": "sonagli",
+  "file": "sonagli.mp3",
+  "categoria": "jingle",
+  "testo": "Sonagli da slitta natalizi"
+ }
+]
