@@ -684,6 +684,45 @@
   "testo": "L'entrée à la patinoire coûte dix euros pour les adultes et huit euros pour les enfants jusqu'à douze ans, sans limite de temps, et la location des patins est gratuite !"
  },
  {
+  "id": "pausa_pranzo",
+  "file": "pausa_pranzo.mp3",
+  "categoria": "orari",
+  "testo": "La pista chiude per la pausa pranzo! Riapriamo alle quattordici e trenta: vi aspettiamo, buon appetito!",
+  "poi": "pausa_pranzo_fr"
+ },
+ {
+  "id": "pausa_pranzo_fr",
+  "file": "pausa_pranzo_fr.mp3",
+  "categoria": "francese",
+  "testo": "La patinoire ferme pour la pause déjeuner ! On rouvre à quatorze heures trente : on vous attend, bon appétit !"
+ },
+ {
+  "id": "riapertura_pausa",
+  "file": "riapertura_pausa.mp3",
+  "categoria": "orari",
+  "testo": "Si riparte! La pista di pattinaggio è di nuovo aperta: tutti sul ghiaccio!",
+  "poi": "riapertura_pausa_fr"
+ },
+ {
+  "id": "riapertura_pausa_fr",
+  "file": "riapertura_pausa_fr.mp3",
+  "categoria": "francese",
+  "testo": "C'est reparti ! La patinoire est de nouveau ouverte : tout le monde sur la glace !"
+ },
+ {
+  "id": "orari_pista",
+  "file": "orari_pista.mp3",
+  "categoria": "servizi",
+  "testo": "Gli orari della pista: nei giorni feriali fino al ventitré dicembre dalle quindici alle diciannove; il sabato, la domenica e i festivi dalle dieci e trenta alle dodici e trenta e dalle quattordici e trenta alle ventuno. Dal ventisei dicembre, anche nei feriali, dalle dieci e trenta alle dodici e trenta e dalle quattordici e trenta alle venti. Vi aspettiamo!",
+  "poi": "orari_pista_fr"
+ },
+ {
+  "id": "orari_pista_fr",
+  "file": "orari_pista_fr.mp3",
+  "categoria": "francese",
+  "testo": "Les horaires de la patinoire : en semaine jusqu'au vingt-trois décembre, de quinze heures à dix-neuf heures ; le samedi, le dimanche et les jours fériés, de dix heures trente à midi trente et de quatorze heures trente à vingt et une heures. À partir du vingt-six décembre, même en semaine, de dix heures trente à midi trente et de quatorze heures trente à vingt heures. On vous attend !"
+ },
+ {
   "id": "jingle_richiamo",
   "file": "jingle_richiamo.mp3",
   "categoria": "jingle",
