@@ -528,30 +528,10 @@
   "testo": "Pour s'amuser en toute sécurité : on patine tous dans le même sens, on ne court pas, on ne pousse pas et pas de croche-pieds. On ne s'assoit pas sur les bords, et les plus petits doivent être accompagnés. Merci !"
  },
  {
-  "id": "pausa_ghiaccio",
-  "file": "pausa_ghiaccio.mp3",
+  "id": "pulizia_pista",
+  "file": "pulizia_pista.mp3",
   "categoria": "annunci",
-  "testo": "La pista chiude per qualche minuto per sistemare il ghiaccio. Torniamo subito!",
-  "poi": "pausa_ghiaccio_fr"
- },
- {
-  "id": "pausa_ghiaccio_fr",
-  "file": "pausa_ghiaccio_fr.mp3",
-  "categoria": "francese",
-  "testo": "La patinoire ferme quelques minutes pour refaire la glace. On revient tout de suite !"
- },
- {
-  "id": "riapertura",
-  "file": "riapertura.mp3",
-  "categoria": "annunci",
-  "testo": "Il ghiaccio è pronto, liscio come uno specchio! La pista è di nuovo aperta!",
-  "poi": "riapertura_fr"
- },
- {
-  "id": "riapertura_fr",
-  "file": "riapertura_fr.mp3",
-  "categoria": "francese",
-  "testo": "La glace est prête, lisse comme un miroir ! La patinoire est de nouveau ouverte !"
+  "testo": "Attenzione, attenzione! Tra pochi istanti la pista verrà pulita. Fate attenzione alla pala: lasciate passare chi pulisce e pattinate con prudenza. Grazie a tutti!"
  },
  {
   "id": "noleggio_pinguini",
